@@ -21,8 +21,8 @@ public class SecurityManagerTest {
   public void setup() throws Exception {
     // first we need to create a keypair
     KeyPairGenerator keyGen = KeyPairGenerator.getInstance(ALGORITHM);
-    // we need a 2048 bit RSA key for this test
-    keyGen.initialize(2048);
+    // we need a 4096 bit RSA key for this test
+    keyGen.initialize(4096);
     // generate the actual keys
     keyPair = keyGen.generateKeyPair();
   }

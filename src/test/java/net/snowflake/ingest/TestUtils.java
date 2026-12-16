@@ -147,7 +147,7 @@ public class TestUtils {
       host = dummyHost;
       scheme = dummyScheme;
       KeyPairGenerator kpg = KeyPairGenerator.getInstance("RSA");
-      kpg.initialize(2048);
+      kpg.initialize(4096);
       keyPair = kpg.generateKeyPair();
       privateKey = keyPair.getPrivate();
       privateKeyPem = java.util.Base64.getEncoder().encodeToString(privateKey.getEncoded());

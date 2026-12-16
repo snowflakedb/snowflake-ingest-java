@@ -134,6 +134,7 @@ public class IngestExampleHelper {
   }
 
   private static String ALGORITHM = "RSA";
+  private static final int RSA_KEY_SIZE = 4096;
 
   /**
    * Generates an RSA keypair for use in this test
@@ -145,7 +146,7 @@ public class IngestExampleHelper {
   public static KeyPair generateKeyPair() throws NoSuchProviderException, NoSuchAlgorithmException {
     KeyPairGenerator keyGen = KeyPairGenerator.getInstance(ALGORITHM);
     SecureRandom random = SecureRandom.getInstance("SHA1PRNG", "SUN");
-    keyGen.initialize(2048, random);
+    keyGen.initialize(RSA_KEY_SIZE, random);
     return keyGen.generateKeyPair();
   }
 
