@@ -143,6 +143,7 @@ ADDITIONAL_LICENSES_MAP = {
     "io.grpc:grpc-opentelemetry": APACHE_LICENSE,
     "io.opentelemetry:opentelemetry-api": APACHE_LICENSE,
     "io.opentelemetry:opentelemetry-api-incubator": APACHE_LICENSE,
+    "io.opentelemetry:opentelemetry-common": APACHE_LICENSE,
     "io.opentelemetry:opentelemetry-context": APACHE_LICENSE,
     "io.opentelemetry:opentelemetry-sdk": APACHE_LICENSE,
     "io.opentelemetry:opentelemetry-sdk-extension-autoconfigure-spi": APACHE_LICENSE,
