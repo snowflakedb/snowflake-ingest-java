@@ -134,14 +134,14 @@ public class SimpleIngestManager implements AutoCloseable {
     /**
      * getKeyPair - returns the key-pair we're using for authentication
      *
-     * @return the RSA 2048 key-pair we use to sign tokens
+     * @return the RSA key-pair we use to sign tokens
      */
     public KeyPair getKeypair() {
       return keypair;
     }
 
     /**
-     * setKeypair - sets the RSA 2048 bit keypair we'll be using for token signing
+     * setKeypair - sets the RSA keypair we'll be using for token signing
      *
      * @param keypair the keypair we'll be using for auth
      * @return the current builder with the key set
